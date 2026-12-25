@@ -1,5 +1,9 @@
 # Changelog
 
+## Version 3.11.1
+
+- Fixed: Honoi flag
+
 ## Version 3.11.0
 
 - Fixed: Regional dropdown on performance ranking was not added to the website.
